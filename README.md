@@ -1,2 +1,2 @@
 # Oneliner_Powershell_Revshell
-This is for educational purpose only
+This is for educational purpose only. It's been a long time since i have done anything literally upload or show interest in this field today is the first day after literally been out of this thing for more than a year now i just thought of upload this thing just for fun i don't even know if this thing is allowed or not just use it for educational purpose only bye bye!!
